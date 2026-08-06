@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Paper Bag Price Calculator</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f4f4f4;
+text-align:center;
+padding:40px;
+}
+
+.box{
+background:white;
+padding:20px;
+max-width:400px;
+margin:auto;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px;
+}
+
+button{
+padding:12px 20px;
+background:green;
+color:white;
+border:none;
+border-radius:8px;
+}
+
+h2{
+color:green;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+
+<h2>Paper Bag Price Calculator</h2>
+
+<input type="number" id="qty" placeholder="Enter Quantity">
+
+<input type="number" id="price" placeholder="Price Per Bag">
+
+<button onclick="calculate()">Calculate</button>
+
+<h3 id="result"></h3>
+
+</div>
+
+<script>
+
+function calculate(){
+
+let qty = Number(document.getElementById("qty").value);
+let price = Number(document.getElementById("price").value);
+
+let total = qty * price;
+
+document.getElementById("result").innerHTML =
+"Total Price = ₹" + total;
+
+}
+
+</script>
+
+</body>
+</html>
